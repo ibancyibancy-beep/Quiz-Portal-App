@@ -1,0 +1,5 @@
+{
+  "name": "QuizWise AI Portal",
+  "description": "A modern, AI-powered examination portal for creating, taking, and analyzing quizzes across various subjects using Gemini 3.",
+  "requestFramePermissions": []
+}
